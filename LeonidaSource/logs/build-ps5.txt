@@ -1,0 +1,8 @@
+  build/menu_1.002.001.elf        135 files  byte for byte the original
+  build/menu_1.003.001.elf        135 files  byte for byte the original
+  build/mod_host_1.002.001.bin    103 files  byte for byte the original
+  build/mod_host_1.003.001.bin    103 files  byte for byte the original
+  build/goodloader.elf             20 files  byte for byte the original
+  LeonidaLoader_v0.8.elf           98 files  byte for byte the original
+
+  Built in 25 seconds.
