@@ -1,3 +1,7 @@
+# Proof
+<img width="995" height="496" alt="image" src="https://github.com/user-attachments/assets/ace0c66a-95d3-4dee-9a57-09f8e8e033b6" />
+
+
 # My statement
 
 I want to clarify why I’m making this statement and why I’ve decided to distance myself from Alex.
