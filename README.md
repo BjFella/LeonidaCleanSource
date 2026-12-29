@@ -4,7 +4,7 @@
 
 # My statement
 
-I want to clarify why I’m making this statement and why I’ve decided to distance myself from Alex.
+I want to clarify why I’m making this statement and why I’ve decided to distance myself from AlexZero.
 
 Alex and I were friends for approximately two weeks. During that time, I had the opportunity to get to know him personally and witnessed a consistent pattern of behavior that I found extremely toxic, disrespectful, and unnecessarily hostile toward others.
 
